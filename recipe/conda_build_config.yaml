@@ -45,3 +45,11 @@ libstdcxx_version:     # [linux]
 # conda-forge root_base variant (cxx20/cxx23 in its build string)
 root_cxx_standard:
   - 23
+
+# The exact root_base build the published hep-forge packages (acts, dd4hep,
+# hepmc, ...) are pinned to; a newer one would not install next to them.
+# Move it only when the whole ROOT stack is rebuilt.
+root_base_version:
+  - 6.38.06
+root_base_build:
+  - 0

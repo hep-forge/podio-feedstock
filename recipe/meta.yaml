@@ -43,7 +43,7 @@ requirements:
     - cmake
     - make
   host:
-    - root_base {{ root }}.* cxx{{ root_cxx_standard }}*
+    - root_base {{ root_base_version }} cxx{{ root_cxx_standard }}*_{{ root_base_build }}
     # tools/src/tabulate.h uses fmt::format in a way fmt 12 removed/
     # changed (build error: "'format' is not a member of 'fmt'"); cap
     # below the break until podio's bundled tabulate.h is updated upstream.
